@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "clean": "rimraf dist",
-    "build": "npm run clean && vite build",
+    "build": "node init && npm run clean && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
